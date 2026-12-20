@@ -17,7 +17,3 @@ This repository presents **the creation of the model**: the mathematical constru
 The presentation also covers more recent approaches: LBP, SVM and CNNs.
 
 **Key concepts:** linear algebra, spectral theorem, PCA, SVD, orthogonal projection.
-
-## Team
-
-Kenz (covariance matrix, eigendecomposition and dimension reduction), Thanus and Amazir.
