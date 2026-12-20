@@ -1,3 +1,7 @@
+# Face Recognition with Eigenfaces: building the model
+
+Team project, Bachelor's in Mathematics (Licence de mathématiques), Université Paris Cité.
+
 This repository presents **the creation of the model**: the mathematical construction of a face recognition model based on **Eigenfaces**, that is, Principal Component Analysis (PCA) applied to face images.
 
 📄 Full presentation: [`Presentation_ReconnaissanceFaciale.pdf`](Presentation_ReconnaissanceFaciale.pdf)
@@ -13,3 +17,7 @@ This repository presents **the creation of the model**: the mathematical constru
 The presentation also covers more recent approaches: LBP, SVM and CNNs.
 
 **Key concepts:** linear algebra, spectral theorem, PCA, SVD, orthogonal projection.
+
+## Team
+
+Kenz (covariance matrix, eigendecomposition and dimension reduction), Thanus and Amazir.
